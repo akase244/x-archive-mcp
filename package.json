@@ -1,0 +1,25 @@
+{
+  "name": "x-archive-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for X (Twitter) archive data",
+  "type": "module",
+  "bin": {
+    "x-archive-mcp": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.0.1",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

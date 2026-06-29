@@ -1,0 +1,5 @@
+node_modules/
+dist/
+
+# X アーカイブデータ（個人情報を含むため除外）
+twitter-*/
